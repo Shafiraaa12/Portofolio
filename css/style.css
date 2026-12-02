@@ -2748,3 +2748,131 @@ body.modal-open {
     font-size: 2rem;
   }
 }
+
+/* PAGE TESTING */
+.testing-page {
+    padding-bottom: 60px;
+}
+
+.testing-header {
+    margin-bottom: 32px;
+}
+
+.testing-back {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.testing-hero {
+    margin-bottom: 48px;
+}
+
+.testing-label {
+    color: var(--brand);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.testing-hero__heading {
+    font-size: 32px;
+    line-height: 1.3;
+    color: var(--text);
+    margin-bottom: 16px;
+}
+
+.testing-section {
+    margin-bottom: 40px;
+}
+
+.testing-section__heading {
+    font-size: 22px;
+    color: var(--text);
+    margin-bottom: 20px;
+}
+
+.testing-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.testing-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.testing-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+}
+
+.testing-card__content {
+    padding: 24px;
+}
+
+.testing-card__number {
+    color: var(--brand);
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.testing-card__heading {
+    font-size: 18px;
+    color: var(--text);
+    margin-bottom: 12px;
+}
+
+.testing-card__description {
+    color: var(--text-light);
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 18px;
+}
+
+.testing-card__tools {
+    font-size: 13px;
+    color: var(--text-light);
+    margin-bottom: 20px;
+}
+
+.testing-card__links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.testing-card__links a {
+    color: var(--brand);
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.testing-card__links a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .testing-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .testing-hero__heading {
+        font-size: 26px;
+    }
+
+    .testing-section__heading {
+        font-size: 20px;
+    }
+}
